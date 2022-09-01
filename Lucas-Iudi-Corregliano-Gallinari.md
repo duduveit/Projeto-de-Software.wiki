@@ -1,1 +1,9 @@
-teste
+Nacionalidade: Brasileiro
+Idade:21 anos
+TIA:32138628
+
+#Áreas de interesses
+
+#Formalação acadêmica
+
+#Idiomas 
