@@ -5,6 +5,10 @@
 # Áreas de interesses
 
 # Formação acadêmica
+* Ensino médio(2018)
 
 # Idiomas 
+* Português Nativo
+* Inglês Avançado
+* Espanhol intermediário
 
