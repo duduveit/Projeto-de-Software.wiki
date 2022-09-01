@@ -1,9 +1,10 @@
-Nacionalidade: Brasileiro
-Idade:21 anos
-TIA:32138628
+* Nacionalidade: Brasileiro
+* Idade:21 anos
+* TIA:32138628
 
-#Áreas de interesses
+# Áreas de interesses
 
-#Formalação acadêmica
+# Formação acadêmica
 
-#Idiomas 
+# Idiomas 
+
