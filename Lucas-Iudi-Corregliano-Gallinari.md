@@ -19,7 +19,7 @@
 * Espanhol intermediário
 
 # Cursos e Experiências
-* Cultura Inglesa
+* Cultura Inglesa, até o avançado.
 * Alura (em breve)
 * Estagio (com sorte) 
 
