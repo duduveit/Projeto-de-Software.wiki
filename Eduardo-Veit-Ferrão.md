@@ -18,11 +18,8 @@
      - Operador de caixa;
      - Fiscal de caixa;
      - Conferidor;
-     - Repositor;
-
-***
-
-
+     - Repositor;> > 
+> > 
 	Principais resultados: Em pouco mais de um ano a empresa teve faturamento superior a R$X.XXX,XX e mais de 1.000 alunos inscritos, posicionando-se como uma das principais opções de cursos para universitários no Rio de Janeiro.
 
 
