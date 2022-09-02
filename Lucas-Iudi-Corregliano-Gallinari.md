@@ -8,7 +8,9 @@
 
 # Áreas de interesses
 * Data Science
-
+* Machine Learning
+* Software Developer
+* DevOps
 
 # Formação acadêmica
 * Ensino médio(2018)
