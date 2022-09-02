@@ -4,15 +4,19 @@
 * E-mail: lb.beloti@gmail.com
 * TIA: 32160062
 
+# Resumo
+
+
 # Área do Interesse
-* Banco de dados
+* Database
 * Inteligência artificial
-* 
+* Eletrônica
+* Animação e edição de vídeo
 
 # Formação Acadêmica
 * Ensino Fundamental - Escola São José de Vila Matilde (2016)
 * Ensino Médio - Escola São José de Vila Matilde (2019)
-* Graduação - Universidade Presbiteriana Mackenzie – Ciência da computação (Previsão de formação 2024)
+* Graduação - Universidade Presbiteriana Mackenzie – Ciência da computação (Previsão de formação 2024/2)
 
 # Idiomas
 * Português Nativo
