@@ -7,6 +7,7 @@
 
 
 # Áreas de interesses
+* Data Science
 
 
 # Formação acadêmica
