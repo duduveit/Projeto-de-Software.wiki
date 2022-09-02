@@ -1,12 +1,20 @@
-* Nacionalidade: 
-* Idade: 
-* TIA: 
+* Nacionalidade: Brasileiro
+* Idade: 20 anos
+* Endereço: Rua Lutécia, 950 - Vila Carrão
+* E-mail: lb.beloti@gmail.com
+* TIA: 32160062
 
 # Área do Interesse
-* Database
+* Banco de dados
+* Inteligência artificial
+* 
 
 # Formação Acadêmica
-* Colégio
+* Ensino Fundamental - Escola São José de Vila Matilde (2016)
+* Ensino Médio - Escola São José de Vila Matilde (2019)
+* Graduação - Universidade Presbiteriana Mackenzie – Ciência da computação (Previsão de formação 2024)
 
 # Idiomas
-*Portugues Nativo
+* Português Nativo
+* Inglês avançado
+* Espanhol básico
