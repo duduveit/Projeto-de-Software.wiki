@@ -14,7 +14,7 @@
 
 # Formação acadêmica
 * Ensino médio(2018)
-* Graduado em Ciências da Computação, Previsão de formatura 2024.
+* Universidade Presbiteriana Mackenzie – Ciência da computação, previsão de formação no 2° semestre de 2024 | Estudante do 4º período
 
 # Idiomas 
 * Português Nativo
