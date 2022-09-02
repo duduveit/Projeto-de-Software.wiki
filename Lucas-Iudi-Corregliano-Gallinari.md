@@ -1,6 +1,6 @@
 * Nacionalidade: Brasileiro
-* Idade:21 anos
-* TIA:32138628
+* Idade: 21 anos
+* TIA: 32138628
 * Email: lucasiudicorregliano@gmail.com
 
 # Resumo
