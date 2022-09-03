@@ -6,7 +6,6 @@
 # Resumo
 
 
-
 # Áreas de interesses
 * Data Science
 * Machine Learning
