@@ -5,7 +5,7 @@
 * TIA: 32160062
 
 # Resumo
-
+Busco sempre o aprendizado, a inovação e excelência constante em tudo que faço Trabalho de forma dinâmica tanto em grupo quanto sozinho, pensando sempre nos demais em tudo que me for confiado. 
 
 # Área do Interesse
 * Database
