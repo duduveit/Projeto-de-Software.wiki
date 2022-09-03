@@ -3,9 +3,6 @@
 * TIA: 32138628
 * Email: lucasiudicorregliano@gmail.com
 
-# Resumo
-
-
 # Áreas de interesses
 * Data Science
 * Machine Learning
