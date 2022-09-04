@@ -1,1 +1,1 @@
-[Link para o diagrama de casos de uso](https://www.figma.com/file/wseaQ5EDgKjrMxSyfbPxUd/Sistema-Delivery---Pizzaria-ComeBem?node-id=0%3A1)
+[Link para o diagrama de casos de uso](https://www.figma.com/file/1147660756037351258)
