@@ -1,1 +1,1 @@
-Link: https://github.com/duduveit/Projeto-de-Software/wiki
+[Link para o diagrama de casos de uso](https://github.com/duduveit/Projeto-de-Software/wiki)
