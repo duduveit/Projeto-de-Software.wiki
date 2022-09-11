@@ -16,7 +16,7 @@ Pontos de Extensão | Não há
 # Fluxo Principal
 | Left-aligned | Center-aligned |
 | :---         | :---           |
-| git status   | git status     |
+| Ações do Ator   | Ações do Sistema     |
 | git diff     | git diff       |
 
 <!--EndFragment-->
