@@ -14,13 +14,9 @@ Pontos de Extensão | Não há
 
 
 # Fluxo Principal
-| Ações do Ator   | Ações do Sistema     |
-| :---         | :---           |
-| 1. Cliente informa o lugar aonde deseja receber a entrega   | 2. O Sistema Salva o lugar\n 3.	O Sistema verifica se o pagamento foi realizado\n 4.	O Sistema seleciona o Entregador para entregar o pedido|
-|
-| git diff     | git diff       |
-| Ações do Ator   | Ações do Sistema     |
-| git diff     | git diff       |
+![image](https://user-images.githubusercontent.com/83624858/189508109-30ffa593-0f06-4b71-94cf-5aabd7b6730f.png)
+
+
 <!--EndFragment-->
 </body>
 
