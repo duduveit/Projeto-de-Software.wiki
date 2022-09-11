@@ -424,15 +424,18 @@ Pós-condição | Deve ter alguém apto para receber o pedido
 Pontos de Inclusão | Não há
 Pontos de Extensão | Não há
 
-Fluxo Principal
---
-Ações do Ator | Ações do Sistema
-O        Cliente informa o lugar aonde deseja receber a entrega. | 2.         O Sistema salva o lugar.   3.         O Sistema verifica se o pagamento foi realizado   4.         O Sistema seleciona o Entregador para entregar o   pedido.
-O        Entregador recebe o pedido finalizado para iniciar a entrega, junto com        outros pedidos de outros clientes. | 6.         O Sistema avisa para o cliente que a entrega está a   caminho.
-7.         O Cliente acompanha o caminho do entregador e   consegue ver o tempo estimado da entrega. | O Sistema        também acompanha o percurso para evitar atrasos do entregador.
-O        Entregador chega ao destino. | 10.      O Sistema informa o Cliente que seu pedido chegou.
 
-
+Identificador | UC003
+-- | --
+Nome | Entrega pedido
+Atores | Entregador e Cliente
+Sumário | O Entregador entrega o pedido finalizado para o cliente
+Complexidade | Alta
+Regras de Negócio | RN1,  RN2, RN3, RN4.
+Pré-condições | O pedido deve estar pronto
+Pós-condição | Deve ter alguém apto para receber o pedido
+Pontos de Inclusão | Não há
+Pontos de Extensão | Não há
 
 <!--EndFragment-->
 </body>
