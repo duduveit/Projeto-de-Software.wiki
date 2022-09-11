@@ -8,6 +8,9 @@
 ![image](https://user-images.githubusercontent.com/83624858/189508133-6e7774de-b406-4aa5-8207-38af44309c65.png)
 # Fluxos de Exceção
 ![image](https://user-images.githubusercontent.com/83624858/189508159-2be05ea6-67f6-4a41-8619-b4e03fcbfefc.png)
+# Regras de Negócio Casos de Uso
+![image](https://user-images.githubusercontent.com/83624858/189508172-fec63d48-465f-452f-aa86-c34707d064f7.png)
+
 
 <!--EndFragment-->
 </body>
