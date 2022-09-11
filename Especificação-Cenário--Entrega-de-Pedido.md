@@ -14,10 +14,10 @@ Pontos de Extensão | Não há
 
 
 # Fluxo Principal
-| Left-aligned | Center-aligned | Right-aligned |
-| :---         |     :---:      |          ---: |
-| git status   | git status     | git status    |
-| git diff     | git diff       | git diff      |
+| Left-aligned | Center-aligned |
+| :---         |     :---:      |
+| git status   | git status     |
+| git diff     | git diff       |
 
 <!--EndFragment-->
 </body>
