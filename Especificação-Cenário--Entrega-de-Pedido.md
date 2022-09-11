@@ -14,7 +14,7 @@ Pontos de Extensão | Não há
 
 
 # Fluxo Principal
-| Left-aligned | Center-aligned |
+| Left-aligned Center-aligned |
 | :---         |     :---:      |
 | git status   | git status     |
 | git diff     | git diff       |
