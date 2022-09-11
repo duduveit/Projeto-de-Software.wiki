@@ -17,8 +17,11 @@ Pontos de Extensão | Não há
 | Left-aligned | Center-aligned |
 | :---         | :---           |
 | Ações do Ator   | Ações do Sistema     |
+| 1. Cliente informa o lugar aonde deseja receber a entrega   | 2. O Sistema Salva o lugar
+3.     |
 | git diff     | git diff       |
-
+| Ações do Ator   | Ações do Sistema     |
+| git diff     | git diff       |
 <!--EndFragment-->
 </body>
 
