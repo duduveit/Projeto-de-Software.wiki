@@ -14,17 +14,10 @@ Pontos de Extensão | Não há
 
 
 # Fluxo Principal
-| Fluxo Principal |
--- | --
-Nome | Entrega pedido
-Atores | Entregador e Cliente
-Sumário | O Entregador entrega o pedido finalizado para o cliente
-Complexidade | Alta
-Regras de Negócio | RN1,  RN2, RN3, RN4.
-Pré-condições | O pedido deve estar pronto
-Pós-condição | Deve ter alguém apto para receber o pedido
-Pontos de Inclusão | Não há
-Pontos de Extensão | Não há
+| Left-aligned | Center-aligned | Right-aligned |
+| :---         |     :---:      |          ---: |
+| git status   | git status     | git status    |
+| git diff     | git diff       | git diff      |
 
 <!--EndFragment-->
 </body>
