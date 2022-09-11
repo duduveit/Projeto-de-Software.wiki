@@ -14,7 +14,6 @@ Pontos de Extensão | Não há
 
 
 # Fluxo Principal
-| Left-aligned | Center-aligned |
 | :---         | :---           |
 | Ações do Ator   | Ações do Sistema     |
 | 1. Cliente informa o lugar aonde deseja receber a entrega   | 2. O Sistema Salva o lugar
