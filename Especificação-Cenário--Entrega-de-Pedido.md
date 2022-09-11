@@ -14,8 +14,8 @@ Pontos de Extensão | Não há
 
 
 # Fluxo Principal
-| :---         | :---           |
 | Ações do Ator   | Ações do Sistema     |
+| :---         | :---           |
 | 1. Cliente informa o lugar aonde deseja receber a entrega   | 2. O Sistema Salva o lugar
 3.     |
 | git diff     | git diff       |
