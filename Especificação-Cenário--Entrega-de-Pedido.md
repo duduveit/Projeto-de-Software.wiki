@@ -14,7 +14,6 @@ Pontos de Extensão | Não há
 
 
 # Fluxo Principal
-Fluxo Principal
 Nome | Entrega pedido
 Atores | Entregador e Cliente
 Sumário | O Entregador entrega o pedido finalizado para o cliente
