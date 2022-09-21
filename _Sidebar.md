@@ -1,6 +1,7 @@
 **Home**
 * [Resumo](https://github.com/duduveit/Projeto-de-Software/wiki)
 * [Diagrama de Casos de Uso](https://github.com/duduveit/Projeto-de-Software/wiki/Diagrama-de-Casos-de-Uso)
+* [Diagrama de Classes de Domínio](https://github.com/duduveit/Projeto-de-Software/wiki/Diagrama-de-Classes-de-Dom%C3%ADnio)
 
 **Integrantes do grupo**
 * [Eduardo Veit Ferrão](https://github.com/duduveit/Projeto-de-Software/wiki/Eduardo-Veit-Ferr%C3%A3o)
