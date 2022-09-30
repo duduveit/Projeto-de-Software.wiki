@@ -6,7 +6,7 @@
 |Sumário|Permitir o cliente solicitar o acompanhamento dos pedidos realizador na plataforma da ComeBem Pizzaria|
 |Complexidade|Alta|
 |Regras de Negócio|Não há|
-|Pré-Condições|cliente com login válido, cliente com pedidos em andamento ou pedidos anteriores entregues|
+|Pré-Condições|Cliente com login válido, cliente com pedidos em andamento ou pedidos anteriores entregues|
 |Pós-Condições|Informações do pedido do cliente exibidas: data e hora do pedido, produtos, valores, endereço de entrega|
 |Pontos de Inclusão|Busca Pedido|
 |Pontos de Exclusão|Não há|
