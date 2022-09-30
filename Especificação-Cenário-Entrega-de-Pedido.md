@@ -1,16 +1,13 @@
 # Cenário Entrega de Pedido - Lucas Iudi Corregliano Gallinari
 
-![image](https://user-images.githubusercontent.com/83624858/189508122-dd2f9e50-c2c2-49c9-bf45-0ec3fac0417f.png)
 
-# Fluxo Principal
-![image](https://user-images.githubusercontent.com/83624858/189508109-30ffa593-0f06-4b71-94cf-5aabd7b6730f.png)
-# Fluxos Alternativos
-![image](https://user-images.githubusercontent.com/83624858/189508133-6e7774de-b406-4aa5-8207-38af44309c65.png)
-# Fluxos de Exceção
-![image](https://user-images.githubusercontent.com/83624858/189508159-2be05ea6-67f6-4a41-8619-b4e03fcbfefc.png)
-# Regras de Negócio Casos de Uso
-![image](https://user-images.githubusercontent.com/83624858/189508172-fec63d48-465f-452f-aa86-c34707d064f7.png)
-
+# Fluxo principal
+| Ações do Ator | Ações do Sistema |
+| :---: | :---: |
+|1.O Entregador recolhe o pedido finalizado, e o armazena no veiculo, que será para a entrega.| 2. O Sistema informa que o pedido já foi finalizado para o Cliente 
+3.	O Sistema procura menor rota entre a franquia e o local de entrega, e informa para o Entregador o caminho.
+4.	O Sistema informa ao Entregador as informações necessárias como: Endereço, nome do Cliente, quais foram os itens pedido, e se será necessário troco ou uma maquina de cartão.|
+|3. O cliente seleciona um pedido específico para acompanhar. | 4. Sistema exibe informações do pedido selecionado pelo cliente: número do pedido, nome do estabelecimento, data e hora, produtos pedidos, valor total, rota de entrega e informações do entregador e o caso de uso termina.|
 
 <!--EndFragment-->
 </body>
