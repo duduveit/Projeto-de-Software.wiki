@@ -1,18 +1,30 @@
-# Cenário Acompanhar pedido - Eduardo Veit Ferrão
+# Cenário Acompanhamento Pedido - Eduardo Veit Ferrão
 |Identificador|UC002|
 | :---:  | :---: |
-|Nome|Content Cell|
-|Atores|Content Cell|
+|Nome|Acompanhamento Pedido|
+|Atores|Cliente (Principal)|
+|Sumário|Permitir o cliente solicitar o acompanhamento dos pedidos realizador na plataforma da ComeBem Pizzaria|
+|Complexidade|Alta|
+|Regras de Negócio|Não há|
+|Pré-Condições|cliente com login válido, cliente com pedidos em andamento ou pedidos anteriores entregues|
+|Pós-Condições|Informações do pedido do cliente exibidas: data e hora do pedido, produtos, valores, endereço de entrega|
+|Pontos de Inclusão|Busca Pedido|
+|Pontos de Exclusão|Não há|
 
-![image](https://user-images.githubusercontent.com/84543379/189542637-cc74f65b-3e66-4997-bc45-973d1446fa25.png)
 # Fluxo principal
-![image](https://user-images.githubusercontent.com/84543379/189542734-67460b8a-cc6a-4e35-8dfc-c9051ac58c5a.png)
-# Fluxo alternativo - Violação de RN1
-![image](https://user-images.githubusercontent.com/84543379/189542863-121a44cd-2e79-4087-93e6-fa8429efab1b.png)
-# Fluxo alternativo - Cancelar pedido
-![image](https://user-images.githubusercontent.com/84543379/189542716-e954bb67-d649-47a5-b275-6cb4c2f47afd.png)
-# Fluxo alternativo - Alterar pedido
-![image](https://user-images.githubusercontent.com/84543379/189542800-64beb832-8e29-490f-92f2-804adc2a6e93.png)
-# Regras de negócio
-![image](https://user-images.githubusercontent.com/84543379/189542845-17bdbeae-7e6d-4cee-9ed9-b9b8d2243972.png)
+| Ações do Ator | Ações do Sistema |
+| :---: | :---: |
+|1. O cliente solicita ao sistema o acompanhamento do pedido.| 2. O Sistema exibe uma interface listando os pedidos realizador pelo cliente.|
+|3. O cliente seleciona um pedido específico para acompanhar. | 4. Sistema exibe informações do pedido selecionado pelo cliente: número do pedido, nome do estabelecimento, produtos pedidos, valor total, rota de entrega e informações do entregador e o caso de uso termina.|
+
+# Fluxo alternativo - Passo 4 - Pedidos cancelado
+|4. O sistema informa que o pedido está cancelado e retorna ao passo 2.|
+|:---:|
+
+# Fluxo alternativo - Passo 2 - Não há pedidos realizados
+|2. O sistema informa que não existem pedidos a serem consultados; caso de uso encerrado|
+|:---:|
+
+
+
 
