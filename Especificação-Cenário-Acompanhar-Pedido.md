@@ -1,4 +1,8 @@
 # Cenário Acompanhar pedido - Eduardo Veit Ferrão
+|Identificador   | UC002         |
+| :---:  | :---: |
+| Content Cell   | Content Cell  |
+| Content Cell   | Content Cell  |
 ![image](https://user-images.githubusercontent.com/84543379/189542637-cc74f65b-3e66-4997-bc45-973d1446fa25.png)
 # Fluxo principal
 ![image](https://user-images.githubusercontent.com/84543379/189542734-67460b8a-cc6a-4e35-8dfc-c9051ac58c5a.png)
