@@ -9,6 +9,6 @@
 * [Lucas Iudi Corregliano Gallinari](https://github.com/duduveit/Projeto-de-Software/wiki/Lucas-Iudi-Corregliano-Gallinari)
 
 **Especificação de Cenário**
-* [Acompanhar Entrega](https://github.com/duduveit/Projeto-de-Software/wiki/Especifica%C3%A7%C3%A3o-Cen%C3%A1rio-Acompanhar-Pedido)
+* [Acompanhamento Pedido](https://github.com/duduveit/Projeto-de-Software/wiki/Especifica%C3%A7%C3%A3o-Cen%C3%A1rio-Acompanhar-Pedido)
 * [Entrega de Pedido](https://github.com/duduveit/Projeto-de-Software/wiki/Especifica%C3%A7%C3%A3o-Cen%C3%A1rio-Entrega-de-Pedido)
 * [Realizar Pedido](https://github.com/duduveit/Projeto-de-Software/wiki/Especifica%C3%A7%C3%A3o-Cen%C3%A1rio-Realizar-Pedido)
