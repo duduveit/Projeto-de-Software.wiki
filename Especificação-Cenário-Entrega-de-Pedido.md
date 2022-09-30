@@ -9,7 +9,7 @@
 ![image](https://user-images.githubusercontent.com/83624858/193366783-fa5f5f34-3b59-4dab-a9e5-e8f7e76e15df.png)
 
 # Fluxo de Exceção
-![image](https://user-images.githubusercontent.com/83624858/193366876-2e1eb8d2-d11c-4f8d-b1b7-aa2642ea7435.png)
+![image](https://user-images.githubusercontent.com/83624858/193367239-247d82cf-fdae-4b50-ad03-32181bacff3b.png)
 
 <!--EndFragment-->
 </body>
