@@ -2,7 +2,7 @@
 
 
 # Fluxo Principal
-![image](https://user-images.githubusercontent.com/83624858/193366607-8389fb17-933f-42b5-a5dc-cf9aefd35196.png)
+![image](https://user-images.githubusercontent.com/83624858/193366651-0508e4c6-57de-424b-a31d-c9b11b89efef.png)
 
 # Fluxo Alternativos
 
