@@ -7,7 +7,7 @@
 |Complexidade|Alta|
 |Regras de Negócio|Não há|
 |Pré-Condições|Cliente com login válido, cliente com pedidos em andamento ou pedidos anteriores entregues|
-|Pós-Condições|Informações do pedido do cliente exibidas: número do pedido, nome do estabelecimento, entrega e prevista, produtos pedidos, valor total, rota de entrega, informações do entregador|
+|Pós-Condições|Informações do pedido do cliente exibidas: número do pedido, nome do estabelecimento, entrega prevista, produtos pedidos, valor total, rota de entrega, informações do entregador|
 |Pontos de Inclusão|Busca Pedido|
 |Pontos de Exclusão|Não há|
 
