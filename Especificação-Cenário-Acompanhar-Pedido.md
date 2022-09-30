@@ -1,6 +1,6 @@
 # Cenário Acompanhamento Pedido - Eduardo Veit Ferrão
 |Identificador|UC002|
-| :---:  | :---: |
+| :---  | :---|
 |Nome|Acompanhamento Pedido|
 |Atores|Cliente (Principal)|
 |Sumário|Permitir o cliente solicitar o acompanhamento dos pedidos realizados na plataforma da ComeBem Pizzaria|
@@ -13,17 +13,20 @@
 
 # Fluxo principal
 | Ações do Ator | Ações do Sistema |
-| :---: | :---: |
+| :---| :--- |
 |1. O cliente solicita ao sistema o acompanhamento do pedido.| 2. O Sistema exibe uma interface listando os pedidos realizador pelo cliente.|
 |3. O cliente seleciona um pedido específico para acompanhar. | 4. Sistema exibe informações do pedido selecionado pelo cliente: número do pedido, nome do estabelecimento, data e hora, produtos pedidos, valor total, rota de entrega e informações do entregador e o caso de uso termina.|
 
 # Fluxo alternativo - Passo 4 - Pedido cancelado
-|4. O sistema informa que o pedido está cancelado e retorna ao passo 2.|
-|:---:|
+| Ações do Ator | Ações do Sistema |
+| :---| :--- |
+||4. O sistema informa que o pedido está cancelado e retorna ao passo 2.|
+
 
 # Fluxo alternativo - Passo 2 - Não há pedidos realizados
-|2. O sistema informa que não existem pedidos a serem consultados; caso de uso encerrado|
-|:---:|
+| Ações do Ator | Ações do Sistema |
+| :---| :--- |
+||2. O sistema informa que não existem pedidos a serem consultados; caso de uso encerrado|
 
 
 
