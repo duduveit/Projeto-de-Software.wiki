@@ -32,7 +32,6 @@
 |:---|:---|
 |No Passo 7:- O Entregador relata que o pedido vai atrasar devido a um imprevisto|8.1 O Sistema atualiza o tempo de chegada e informa ao Cliente que ocorreu um imprevisto.|
 |No Passo 7:- O Cliente decide cancelar a entrega durante o trajeto.|8.1 O Sistema informa ao entregador que o pedido foi cancelado, e que o mesmo não vai poder continuar o trajeto.|
-|No Passo 11:- O Cliente paga o pedido, caso tenha escolhido anteriormente se vai ser pago presencialmente.|13.1 O Sistema deve ser informado que o pagamento foi real|
 |No Passo 14:- Cliente decide entregar uma gorjeta.| 15. 1 O Sistema deve ser informado que foi recebido gorjeta.|
 
 # Fluxo de Exceção: Passo 7  - O Entregador sofre algum acidente no caminho
