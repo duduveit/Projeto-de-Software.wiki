@@ -6,7 +6,7 @@
 |Atores|Entregador (Principal), Cliente(Secundário)|
 |Sumário|O Entregador entrega o pedido finalizado para o cliente|
 |Complexidade|Alta|
-|Regras de Negócio|Não há|
+|Regras de Negócio|RN003|
 |Pré-Condições|O pedido deve estar pronto, informar o estado de pagamento, local de entrega informado.|
 |Pós-Condições| Não há|
 |Pontos de Inclusão|Não há|
