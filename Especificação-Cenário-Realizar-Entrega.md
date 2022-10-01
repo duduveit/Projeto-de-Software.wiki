@@ -1,7 +1,7 @@
 # Cenário Realizar Entrega - Lucas Iudi Corregliano Gallinari
 
 |Identificador|UC003|
-| :---:  | :--- |
+| :--- | :--- |
 |Nome|Entrega pedido|
 |Atores|Entregador (Principal), Cliente(Secundário)|
 |Sumário|O Entregador entrega o pedido finalizado para o cliente|
