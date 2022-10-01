@@ -41,6 +41,6 @@
 ||8.1 Em casos mais graves, o Sistema vai reembolsar o Cliente caso ele tenha pagado.|
 
 
-# Interface - Entrega de Pedido
+# Interface - Realizar Entrega
 ![image](https://user-images.githubusercontent.com/83624858/193376064-21c26574-eb2b-4792-baaf-6c94bf579057.png)
 
