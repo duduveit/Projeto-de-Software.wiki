@@ -1,11 +1,11 @@
 # Cenário Acompanhamento Pedido - Eduardo Veit Ferrão
 |Identificador|UC002|
-| :---  | :---|
+| :---| :---|
 |Nome|Acompanhamento Pedido|
 |Atores|Cliente (Principal)|
 |Sumário|Permitir o cliente solicitar o acompanhamento dos pedidos realizados na plataforma da ComeBem Pizzaria|
 |Complexidade|Alta|
-|Regras de Negócio|Não há|
+|Regras de Negócio|RN01|
 |Pré-Condições|Cliente com login válido, cliente com pedidos em andamento ou pedidos anteriores entregues|
 |Pós-Condições|Informações do pedido do cliente exibidas: número do pedido, entrega prevista, produtos pedidos, valor total, andamento da entrega, rota de entrega.|
 |Pontos de Inclusão|Busca Pedido|
