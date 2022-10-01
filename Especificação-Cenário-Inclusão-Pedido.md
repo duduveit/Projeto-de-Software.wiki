@@ -1,11 +1,30 @@
 # Cenário Inclusão Pedido - Leonardo Biagiotti Beloti
-![Captura de Tela (6)](https://user-images.githubusercontent.com/83614505/189545616-897571e3-339c-4830-b262-15f2908a56f7.png)
 
-# Fluxo Principal
-![Captura de Tela (4)](https://user-images.githubusercontent.com/83614505/189545639-6c516420-20cc-49e1-ab77-b62ebbe7abaa.png)
+|Identificador|UC001|
+| :---| :---|
+|Nome|Inclusão Pedido|
+|Atores|Cliente e Franquia|
+|Sumário|O cliente realiza um pedido e é encaminhado para a franquia mais próxima.|
+|Complexidade|Alta|
+|Regras de Negócio|Não utiliza|
+|Pré-Condições|Cliente foi cadastrado e está logado, pizzaria está aberta|
+|Pós-Condições|O pedido foi realizado e enviado a franquia selecionada|
+|Pontos de Inclusão|Localizar franquia|
+|Pontos de Exclusão|Não há|
 
-# Fluxo Alternativo
-![Captura de Tela (7)](https://user-images.githubusercontent.com/83614505/189545680-7b3a9a7a-3061-42ea-8d7d-708e46a7f16f.png)
-
-# Regras de Negócio
-![Captura de Tela (5)](https://user-images.githubusercontent.com/83614505/189545693-b1da5a85-d900-46cf-94cd-7d42b92cecd3.png)
+# Fluxo principal
+| Ações do Ator | Ações do Sistema |
+| :--- | :--- |
+|1. Cliente entra no aplicativo e seleciona a opção “Realizar pedido”.| 2. O sistema exibe o cardápio completo.|
+|3. Cliente define o tamanho da pizza e o tipo de borda, depois pode escolher o(s) sabor(es). Depois pode selecionar bebidas e então sobremesas. Todos os itens tem quantidades selecionáveis.| 5. Sistema salva o pedido do cliente.|
+|4. O cliente adiciona o pedido ao carrinho.|
+|yt|yt|
+|yt|yt|
+|yt|yt|
+|yt|yt|
+|yt|yt|
+|yt|yt|
+|yt|yt|
+|yt|yt|
+|yt|yt|
+|yt|yt|
