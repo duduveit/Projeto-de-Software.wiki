@@ -23,11 +23,14 @@
 | :---| :--- |
 ||2. O sistema informa que não existem pedidos a serem consultados; caso de uso encerrado|
 
-
 # Fluxo alternativo - Passo 4 - Pedido cancelado
 | Ações do Ator | Ações do Sistema |
 | :---| :--- |
 ||4. O sistema informa que o pedido está cancelado e retorna ao passo 3.|
+
+# Interface - Informações do pedido selecionado pelo cliente
+![image](https://user-images.githubusercontent.com/84543379/193375764-756745c3-7491-4892-9a75-9e0c4be119df.png)
+
 
 
 
