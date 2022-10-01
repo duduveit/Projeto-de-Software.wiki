@@ -7,7 +7,7 @@
 |Sumário|O Entregador entrega o pedido finalizado para o cliente|
 |Complexidade|Alta|
 |Regras de Negócio|RN03|
-|Pré-Condições|O pedido deve estar pronto, informar o estado de pagamento, local de entrega informado.|
+|Pré-Condições|O pedido deve estar pronto, local de entrega informado.|
 |Pós-Condições| Não há|
 |Pontos de Inclusão|Não há|
 |Pontos de Exclusão|Não há|
