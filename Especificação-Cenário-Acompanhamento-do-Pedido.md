@@ -28,7 +28,7 @@
 | :---| :--- |
 ||4. O sistema informa que o pedido está cancelado e retorna ao passo 3.|
 
-# Interface - Informações do pedido selecionado pelo cliente
+# Interface - Acompanhamento do Pedido
 ![image](https://user-images.githubusercontent.com/84543379/193375834-2c13c2a6-ef5d-40d4-bada-8f9a0ab4893e.png)
 
 
