@@ -29,7 +29,7 @@
 ||4. O sistema informa que o pedido está cancelado e retorna ao passo 3.|
 
 # Interface - Informações do pedido selecionado pelo cliente
-![image](https://user-images.githubusercontent.com/84543379/193375764-756745c3-7491-4892-9a75-9e0c4be119df.png)
+![image](https://user-images.githubusercontent.com/84543379/193375834-2c13c2a6-ef5d-40d4-bada-8f9a0ab4893e.png)
 
 
 
