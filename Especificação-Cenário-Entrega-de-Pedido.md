@@ -42,5 +42,5 @@
 
 
 # Interface - Entrega de Pedido
-![image](https://user-images.githubusercontent.com/83624858/193376004-382068ab-3a6b-464a-97a0-d5e523431a36.png)
+![image](https://user-images.githubusercontent.com/83624858/193376064-21c26574-eb2b-4792-baaf-6c94bf579057.png)
 
