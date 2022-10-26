@@ -18,12 +18,13 @@
 |1. O Entregador recolhe o pedido finalizado, e o armazena no veiculo, que será para a entrega.| 2. O Sistema informa que o pedido já foi finalizado para o Cliente  
 ||3. O Sistema procura menor rota entre a franquia e o local de entrega, e informa para o Entregador o caminho.| 
 ||4. O Sistema informa ao Entregador as informações necessárias como: Endereço, nome do Cliente, quais foram os itens pedido, e se será necessário troco ou uma maquina de cartão.|
-|5. O Entregador inicia o trajeto entre a franquia e o local de entrega.| 6. O Sistema informa para o Cliente e ao Entregador, o tempo aproximado do trajeto e a distancia do Entregador até a chegada do Entregador no local de entrega.|
-|7. O Entregador dirige da franquia até o local de entrega pela rota calculada.|8. O Sistema atualiza as informações de tempo de chegada e distancia entre o entregador e o local de entrega, conforme o entregador se dirige até o local de entrega|
-|9. O Entregador avisa ao Cliente e ao Sistema, que ele já chegou ao destino, e o entregador aguarda no local.|10. O Sistema avisa ao Cliente que o entregador chegou ao destino.|
-|11. O Entregador verifica as informações repassadas anteriormente, para verificar a veracidade do Cliente, e o Cliente confirma as informações passadas para ele pelo Entregador, e o Cliente realiza o pagamento.|12. O Sistema verifica se o pagamento foi realizado com sucesso.  |
-|13. O Entregador passa ao cliente o pedido de acordo com os itens selecionados Anteriormente|14. O Sistema espera por informações extras|
-|15. O Entregador informa informações extras e que o pedido foi finalizado para o Sistema.|16. O Sistema Finaliza o pedido.|
+|5. O Entregador informa o Sistema que vai iniciar o trajeto.| 6. O Sistema informa o Cliente que o Entregador está a caminho.|
+|7. O Entregador inicia o trajeto entre a franquia e o local de entrega.| 8. O Sistema informa para o Cliente e ao Entregador, o tempo aproximado do trajeto e a distancia do Entregador até a chegada do Entregador no local de entrega.|
+|9. O Entregador dirige da franquia até o local de entrega pela rota calculada.|10. O Sistema atualiza as informações de tempo de chegada e distancia entre o entregador e o local de entrega, conforme o entregador se dirige até o local de entrega|
+|11. O Entregador avisa ao Cliente e ao Sistema, que ele já chegou ao destino, e o entregador aguarda no local.|12. O Sistema avisa ao Cliente que o entregador chegou ao destino.|
+|13. O Entregador verifica as informações repassadas anteriormente, para verificar a veracidade do Cliente, e o Cliente confirma as informações passadas para ele pelo Entregador, e o Cliente realiza o pagamento.|14. O Sistema verifica se o pagamento foi realizado com sucesso.  |
+|15. O Entregador passa ao cliente o pedido de acordo com os itens selecionados Anteriormente|16. O Sistema espera por informações extras|
+|17. O Entregador informa informações extras e que o pedido foi finalizado para o Sistema.|18. O Sistema Finaliza o pedido.|
 
 
 # Fluxo Alternativo – Passo 1 - Cliente decide mudar o destino da entrega.
