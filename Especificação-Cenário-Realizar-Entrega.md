@@ -22,7 +22,7 @@
 |7. O Entregador inicia o trajeto entre a franquia e o local de entrega.| 8. O Sistema informa para o Cliente e ao Entregador, o tempo aproximado do trajeto e a distancia do Entregador até a chegada do Entregador no local de entrega.|
 |9. O Entregador dirige da franquia até o local de entrega pela rota calculada.|10. O Sistema atualiza as informações de tempo de chegada e distancia entre o entregador e o local de entrega, conforme o entregador se dirige até o local de entrega|
 |11. O Entregador avisa ao Cliente e ao Sistema, que ele já chegou ao destino, e o entregador aguarda no local.|12. O Sistema avisa ao Cliente que o entregador chegou ao destino.|
-|13. O Entregador verifica as informações repassadas anteriormente, para verificar a veracidade do Cliente, e o Cliente confirma as informações passadas para ele pelo Entregador, e o Cliente realiza o pagamento.|14. O Sistema verifica se o pagamento foi realizado com sucesso.  |
+|13. O Entregador verifica as informações repassadas anteriormente, para verificar a veracidade do Cliente, e o Cliente confirma as informações passadas para ele pelo Entregador.|14. O Sistema verifica se o pagamento foi realizado com sucesso.  |
 |15. O Entregador passa ao cliente o pedido de acordo com os itens selecionados Anteriormente, O Entregador informa que o pedido foi finalizado para o Sistema.|18. O Sistema Finaliza o pedido.|
 
 
