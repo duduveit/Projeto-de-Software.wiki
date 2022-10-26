@@ -8,7 +8,7 @@
 |Complexidade|Alta|
 |Regras de Negócio|RN03|
 |Pré-Condições|O pedido deve estar pronto, local de entrega informado.|
-|Pós-Condições| Não há|
+|Pós-Condições| O pedido será finalizado e o entregador será dispensado da entrega|
 |Pontos de Inclusão|Não há|
 |Pontos de Exclusão|Não há|
 
