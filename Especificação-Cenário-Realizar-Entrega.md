@@ -23,7 +23,7 @@
 |12. O Entregador verifica as informações repassadas anteriormente como: nome do Cliente e os itens perdidos, para verificar a veracidade do Cliente, e O Entregador entrega ao cliente o pedido de acordo com os itens selecionados anteriormente e O Entregador informa que o pedido foi finalizado para o Sistema.|13. O Sistema Finaliza o pedido.|
 
 
-# Fluxo Alternativo – Passo 1 - Cliente decide mudar o destino da entrega.
+# Fluxo Alternativo
 | Ações do Ator | Ações do Sistema |
 |:---|:---|
 |No Passo 9:- O Entregador relata que o pedido vai atrasar devido a um imprevisto|8.1 O Sistema atualiza o tempo de chegada e informa ao Cliente que ocorreu um imprevisto.|
