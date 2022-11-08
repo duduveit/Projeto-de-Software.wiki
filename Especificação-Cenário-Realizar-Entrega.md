@@ -15,12 +15,12 @@
 # Fluxo principal
 | Ações do Ator | Ações do Sistema |
 | :--- | :--- |
-|1. O Entregador recolhe o pedido finalizado, e o armazena no veiculo, que será para a entrega.| 2. O Sistema informa que o pedido já foi finalizado para o Cliente  3. O Sistema procura menor rota entre a franquia e o local de entrega, e informa para o Entregador o caminho.4. O Sistema informa ao Entregador as informações necessárias como: Endereço, nome do Cliente, quais foram os itens pedido.|
+|1. O Entregador recolhe o pedido finalizado, e o armazena no veiculo, que será utilizado para a entrega.| 2. O Sistema informa que o pedido já foi finalizado para o Cliente  3. O Sistema calcula menor rota entre a franquia e o local de entrega, e informa para o Entregador o caminho.4. O Sistema informa ao Entregador as informações necessárias como: Endereço, nome do Cliente e quais foram os itens pedido.|
 |5. O Entregador informa o Sistema que vai iniciar o trajeto.| 6. O Sistema informa o Cliente que o Entregador está a caminho.|
-|7. O Entregador inicia o trajeto entre a franquia e o local de entrega.| 8. O Sistema informa para o Cliente e ao Entregador, o tempo aproximado do trajeto e a distancia do Entregador até a chegada do Entregador no local de entrega.|
-|9. O Entregador dirige da franquia até o local de entrega pela rota calculada.|10. O Sistema atualiza as informações de tempo de chegada e distancia entre o entregador e o local de entrega, conforme o entregador se dirige até o local de entrega|
-|11. O Entregador avisa ao Cliente e ao Sistema, que ele já chegou ao destino, e o entregador aguarda no local.|12. O Sistema avisa ao Cliente que o entregador chegou ao destino.|
-|13. O Entregador verifica as informações repassadas anteriormente, para verificar a veracidade do Cliente, e O Entregador entrega ao cliente o pedido de acordo com os itens selecionados Anteriormente, O Entregador informa que o pedido foi finalizado para o Sistema.|14. O Sistema Finaliza o pedido.|
+|7. O Entregador inicia o trajeto entre a franquia e o local de entrega.| 8. O Sistema informa para o Cliente e ao Entregador, o tempo aproximado do trajeto e a distancia do Entregador até o local de entrega.|
+|9. O Entregador dirige da franquia até o local de entrega pela rota calculada.|10. O Sistema atualiza as informações de tempo de chegada e distancia entre o entregador e o local de entrega, conforme o entregador se dirige até o local de entrega, e mostra as informações para o Cliente e para o Entregador|
+|11. O Entregador avisa ao Sistema, que ele já chegou ao destino, e o entregador aguarda no local.|12. O Sistema avisa ao Cliente que o entregador chegou ao destino.|
+|13. O Entregador verifica as informações repassadas anteriormente como: nome do Cliente e os itens perdidos, para verificar a veracidade do Cliente, e O Entregador entrega ao cliente o pedido de acordo com os itens selecionados anteriormente e O Entregador informa que o pedido foi finalizado para o Sistema.|14. O Sistema Finaliza o pedido.|
 
 
 # Fluxo Alternativo – Passo 1 - Cliente decide mudar o destino da entrega.
