@@ -23,14 +23,20 @@
 |12. O Entregador verifica as informações repassadas anteriormente como: nome do Cliente e os itens perdidos, para verificar a veracidade do Cliente, e O Entregador entrega ao cliente o pedido de acordo com os itens selecionados anteriormente e O Entregador informa que o pedido foi finalizado para o Sistema.|13. O Sistema Finaliza o pedido.|
 
 
-# Fluxo Alternativo
+# Fluxo Alternativo - 8 Ocorre atraso no tempo da Entrega.
 | Ações do Ator | Ações do Sistema |
 |:---|:---|
-|No Passo 9:- O Entregador relata que o pedido vai atrasar devido a um imprevisto|8.1 O Sistema atualiza o tempo de chegada e informa ao Cliente que ocorreu um imprevisto.|
-|No Passo 9:- O Cliente decide cancelar a entrega durante o trajeto.|8.1 O Sistema informa ao entregador que o pedido foi cancelado, e que o mesmo não vai poder continuar o trajeto.|
+|No Passo 8:- O Entregador relata que o pedido vai atrasar devido a um imprevisto|9.1 O Sistema atualiza o tempo de chegada e informa ao Cliente que ocorreu um imprevisto.|
+|No Passo 8:- O Cliente decide cancelar a entrega durante o trajeto.|9.1 O Sistema informa ao entregador que o pedido foi cancelado, e que o mesmo não vai poder continuar o trajeto.|
+
+# Fluxo Alternativo - 12 Ocorre atraso no tempo da Entrega.
+| Ações do Ator | Ações do Sistema |
+|:---|:---|
+|No Passo 12:- O Entregador verifica que o Cliente não se encontra|13.1 O Sistema avisa o Cliente que o Entregador está esperando, se nenhuma resposta ou uma resposta negativa for recebida, ou seja que o Cliente se encontra ausente portanto não vai conseguir receber o pedido, o pedido é retornado a pizzaria.|
+|No Passo 12:- O Entregador verifica que o Cliente não se encontra|13.1 O Sistema avisa o Cliente que o Entregador está esperando, se uma resposta positiva for recebida, ou seja que o Cliente vai ser capaz de receber o pedido, o Entregador aguarda o Cliente.|
 
 
-# Fluxo de Exceção: Passo 7  - O Entregador sofre algum acidente no caminho
+# Fluxo de Exceção: Passo 8  - O Entregador sofre algum acidente no caminho
 | Ações do Ator | Ações do Sistema |
 | :--- | :--- |
 ||8. O Sistema informa ao cliente do acontecido, e o mesmo receberá atualizações do ocorrido.|
