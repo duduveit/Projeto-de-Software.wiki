@@ -15,8 +15,8 @@
 | Ações do Ator | Ações do Sistema |
 | :---| :--- |
 |1. No menu principal, o cliente seleciona a opção Pedidos. | 2. O sistema realiza uma busca de todos os pedidos filtrado pelo cliente logado|
-||3. O Sistema exibe uma interface listando os pedidos em andamento ou concluídos do cliente. Na interface, cada pedido contém: número do pedido, processo, data. |
-|4. O cliente seleciona um pedido específico. | 5. Sistema exibe um menu de opções ao pedido em andamento do cliente: acompanhar pedido, cancelar pedido ou alterar pedido. Caso o pedido já esteja concluído, o sistema exibe apenas a opção acompanhar pedido.|
+||3. O Sistema exibe uma interface listando os pedidos em andamento ou concluídos do cliente. Na interface, cada pedido contém: número do pedido, processo, data.|
+|4. O cliente seleciona um pedido específico. | 5. Sistema busca o id do pedido especificado pelo cliente e exibe um menu de opções ao pedido em andamento do cliente: acompanhar pedido, cancelar pedido ou alterar pedido. Caso o pedido já esteja concluído, o sistema exibe apenas a opção acompanhar pedido.|
 |5. Cliente seleciona a opção acompanhar pedido. | 7. Sistema exibe informações do pedido selecionado pelo cliente: número do pedido,  entrega prevista, produtos pedidos, valor total, andamento da entrega, rota de entrega e o caso de uso termina.|
 | 8. Caso de uso encerrado.|
 
