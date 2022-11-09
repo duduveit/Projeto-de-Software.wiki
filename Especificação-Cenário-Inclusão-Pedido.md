@@ -22,7 +22,7 @@
 |7. Cliente seleciona a quantidade de pizzas iguais a essa que deseja pedir (1 ou +).||
 |8. Cliente seleciona se deseja pedir bebidas ou sobremesas e suas quantidades.||
 |9. O cliente adiciona o pedido ao carrinho.||
-|11. Cliente seleciona a opção “Finalizar pedido”.|12. Sistema pergunta qual o endereço de entrega do pedido.|
+|11. Cliente seleciona a opção “Ir para o carrinho”.|12. Sistema pergunta qual o endereço de entrega do pedido.|
 |13. Cliente informa o endereço de entrega.|14. Sistema salva o endereço inserido.|
 ||15. Sistema utiliza o endereço do cliente para localizar a franquia mais próxima e/ou menos sobrecarregada.|
 ||16. Sistema salva a franquia escolhida.|
