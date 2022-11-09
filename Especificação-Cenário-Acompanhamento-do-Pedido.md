@@ -22,7 +22,7 @@
 # Fluxo alternativo - Passo 2 - Não há pedidos realizados
 | Ações do Ator | Ações do Sistema |
 | :---| :--- |
-||2. O sistema informa que não existem pedidos a serem consultados|
+||2. O sistema informa que não existem pedidos a serem consultados e retorna ao menu principal|
 
 # Fluxo alternativo - Passo 4 - Pedido cancelado
 | Ações do Ator | Ações do Sistema |
