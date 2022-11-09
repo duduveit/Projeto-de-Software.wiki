@@ -18,7 +18,7 @@
 |1. Cliente entra no aplicativo e seleciona a opção “Realizar pedido”.| 2. Sistema exibe um menu de opções para realizar um pedido: pizza, bebida e sobremesa.|
 |3. Cliente escolhe a opção pizza e define se ela será doce ou salgada, o seu tamanho e se será de um único sabor ou 2 sabores.|4. Sistema salva a opção inserida.|
 ||5. Sistema exibe os sabores de pizza correspondentes com a escolha anterior.|
-|6. Cliente seleciona o(s) sabor(es) de pizza que deseja e o tipo de borda.|10. Sistema salva o pedido inserido.|
+|6. Cliente seleciona o(s) sabor(es) de pizza que deseja.|10. Sistema salva o pedido inserido.|
 |7. Cliente seleciona a quantidade de pizzas iguais a essa que deseja pedir (1 ou +).||
 |8. Cliente seleciona se deseja pedir bebidas ou sobremesas e suas quantidades.||
 |9. O cliente adiciona o pedido ao carrinho.||
