@@ -48,6 +48,6 @@
 # Interface -Passo 2: Sistema Informa que o Pedido foi finalizado
 ![image](https://user-images.githubusercontent.com/83624858/200965390-7665d2bd-8c0b-487c-95a2-3214fe19347f.png)
 
-# Interface -Passo 7 e Passo 9: Sistema Atualiza o Tempo de Chegada e a Distancia
+# Interface -Passo 5, Passo 7 e Passo 9: Sistema Atualiza o Tempo de Chegada e a Distancia
 ![image](https://user-images.githubusercontent.com/83624858/193376064-21c26574-eb2b-4792-baaf-6c94bf579057.png)
 
