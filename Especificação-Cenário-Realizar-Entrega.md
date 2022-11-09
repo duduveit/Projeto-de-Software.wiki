@@ -51,3 +51,7 @@
 # Interface -Passo 5, Passo 7 e Passo 9: Sistema Atualiza o Tempo de Chegada e a Distancia
 ![image](https://user-images.githubusercontent.com/83624858/193376064-21c26574-eb2b-4792-baaf-6c94bf579057.png)
 
+# Interface -Passo 11: Entregador Chegou no Destino
+![image](https://user-images.githubusercontent.com/83624858/200966169-85864559-8567-4151-b79d-d257244f763a.png)
+
+# Interface -Passo 13: Pedido Finalizado
