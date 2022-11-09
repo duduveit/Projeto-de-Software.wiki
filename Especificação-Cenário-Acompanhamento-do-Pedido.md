@@ -32,7 +32,13 @@
 # Diagrama de sequência - Eduardo Veit Ferrão
 ![image](https://user-images.githubusercontent.com/84543379/200917300-a6e86a9c-c19d-4f14-a69d-f4022eb28057.png)
 
-# Interface - Acompanhamento do Pedido
+# Interface - Cliente no menu principal
+![image](https://user-images.githubusercontent.com/84543379/200939748-6f74ac9f-d742-478a-a3ca-03bc801bafcd.png)
+# Interface - Pedidos realizados pelo cliente
+![image](https://user-images.githubusercontent.com/84543379/200941892-18968fb6-3423-4b96-b5e5-42c81bd06991.png)
+# Interface - Opções do cliente ao escolher um pedido
+![image](https://user-images.githubusercontent.com/84543379/200941003-e285dac2-cece-4616-8b1a-955fa570e68a.png)
+# Interface - Detalhes do pedido ao escolher a opção acompanhar pedido
 ![image](https://user-images.githubusercontent.com/84543379/193375834-2c13c2a6-ef5d-40d4-bada-8f9a0ab4893e.png)
 
 
