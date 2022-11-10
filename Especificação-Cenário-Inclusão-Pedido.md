@@ -54,7 +54,21 @@
 |18. Cliente informa que o pagamento será em dinheiro.|19. Sistema pergunta se troco é necessário. |
 |20. Cliente informa se é necessário ou não, e, em caso afirmativo, quanto. |21. Sistema salva a forma de pagamento escolhida.|
 
-# Interface - Inclusão Pedido
-![image](https://user-images.githubusercontent.com/83614505/193378264-f9d82450-035b-4e8d-bdb8-69d645f965ab.png)
+# Diagrama de Sequência
+![seq](https://user-images.githubusercontent.com/83614505/200988035-248fd2aa-8148-4a11-8681-001ca46e10ce.png)
 
+# Interface - Menu principal
+![image](https://user-images.githubusercontent.com/83614505/200988265-81a8621c-d2b7-47bf-899d-65fb5450902e.png)
+# Interface - Escolha do tipo de pizza
+![image](https://user-images.githubusercontent.com/83614505/200988368-2b2d849b-14d4-4233-8fe4-8fc7cf109d0f.png)
+# Interface - Escolha do sabor da pizza
+![image](https://user-images.githubusercontent.com/83614505/200988471-fd73f575-6387-4a14-8787-ae3df629b212.png)
+# Interface - Carrinho do pedido
+![image](https://user-images.githubusercontent.com/83614505/200988551-01479678-91a3-4c1a-8339-ee7f7212878d.png)
+# Interface - Endereço de entrega e método de pagamento
+![image](https://user-images.githubusercontent.com/83614505/200988682-d5a786d6-99f7-498a-9b46-7162f11c8971.png)
+# Interface - Resumo do pedido e seus dados
+![image](https://user-images.githubusercontent.com/83614505/200988765-2019f287-a82d-4911-a30a-013795046638.png)
+# Interface - Mensagem pós compra
+![image](https://user-images.githubusercontent.com/83614505/200988840-c893ccd0-9ff8-40f2-857d-5132f33e69a4.png)
 
