@@ -29,8 +29,11 @@
 | :---| :--- |
 ||4. O sistema informa que o pedido está cancelado e retorna ao passo 3.|
 
-# Diagrama de sequência - Eduardo Veit Ferrão
-![image](https://user-images.githubusercontent.com/84543379/201928111-b5b0fdd7-bc29-40f4-941d-f583616a7714.png)
+# Diagrama de sequência
+![image](https://user-images.githubusercontent.com/84543379/202026298-306443b8-6ae6-4c9d-8d13-5f5b31876bdf.png)
+
+# Diagrama de classe de projeto
+![image](https://user-images.githubusercontent.com/84543379/202027676-c84e0bdd-9237-4713-9ac4-f605c3be7905.png)
 
 # Interface - Cliente no menu principal
 ![image](https://user-images.githubusercontent.com/84543379/200939748-6f74ac9f-d742-478a-a3ca-03bc801bafcd.png)
