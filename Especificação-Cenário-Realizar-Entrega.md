@@ -43,7 +43,7 @@
 ||8.1 Em casos mais graves, o Sistema vai reembolsar o Cliente caso ele tenha pagado.|
 
 # Diagrama de Sequencia  
-![Sem título](https://user-images.githubusercontent.com/83624858/201803495-4ccfc0e1-c445-4d9c-b8e3-d0da05c50353.png)
+![image](https://user-images.githubusercontent.com/83624858/201804300-5a02895e-0dc4-4c86-a167-d398b8a644cb.png)
 
 
 # Interface -Passo 2: Sistema Informa que o Pedido foi finalizado
