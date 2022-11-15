@@ -30,7 +30,7 @@
 ||4. O sistema informa que o pedido está cancelado e retorna ao passo 3.|
 
 # Diagrama de sequência - Eduardo Veit Ferrão
-![image](https://user-images.githubusercontent.com/84543379/200917300-a6e86a9c-c19d-4f14-a69d-f4022eb28057.png)
+![image](https://user-images.githubusercontent.com/84543379/201928111-b5b0fdd7-bc29-40f4-941d-f583616a7714.png)
 
 # Interface - Cliente no menu principal
 ![image](https://user-images.githubusercontent.com/84543379/200939748-6f74ac9f-d742-478a-a3ca-03bc801bafcd.png)
