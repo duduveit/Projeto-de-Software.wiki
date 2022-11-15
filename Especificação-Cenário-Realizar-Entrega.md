@@ -45,6 +45,10 @@
 # Diagrama de Sequencia  
 ![image](https://user-images.githubusercontent.com/83624858/201806299-9d113129-2f7e-4871-bdb1-8f51c6133a7f.png)![image](https://user-images.githubusercontent.com/83624858/201806387-08f14840-f774-4a2f-8eb8-385e3d4c3d89.png)
 
+# Diagrama de Comunicação  
+![image](https://user-images.githubusercontent.com/83624858/201994908-5ce97e9d-5bbc-40b8-824a-7ea18cf6eb80.png)
+
+
 # Interface -Passo 2: Sistema Informa que o Pedido foi finalizado
 ![image](https://user-images.githubusercontent.com/83624858/200965390-7665d2bd-8c0b-487c-95a2-3214fe19347f.png)
 
