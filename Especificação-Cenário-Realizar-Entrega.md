@@ -44,7 +44,7 @@
 
 # Diagrama de Sequencia  
 ![image](https://user-images.githubusercontent.com/83624858/201804380-bc37af4e-8c5e-4ba3-a64e-df3f17107aba.png)
-
+![image](https://user-images.githubusercontent.com/83624858/201804605-1de56002-7117-40ab-bb51-892ead9d756c.png)
 ![image](https://user-images.githubusercontent.com/83624858/201804300-5a02895e-0dc4-4c86-a167-d398b8a644cb.png)
 
 
