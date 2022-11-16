@@ -45,8 +45,8 @@
 # Diagrama de Sequencia  
 ![image](https://user-images.githubusercontent.com/83624858/201806299-9d113129-2f7e-4871-bdb1-8f51c6133a7f.png)![image](https://user-images.githubusercontent.com/83624858/201806387-08f14840-f774-4a2f-8eb8-385e3d4c3d89.png)
 
-# Diagrama de Comunicação  
-![image](https://user-images.githubusercontent.com/83624858/201994908-5ce97e9d-5bbc-40b8-824a-7ea18cf6eb80.png)
+# Diagrama de Classes do Projeto
+![image](https://user-images.githubusercontent.com/83624858/202066596-f38bbfe8-afdc-47c6-b2be-c2e49e43ddfe.png)
 
 
 # Interface -Passo 2: Sistema Informa que o Pedido foi finalizado
