@@ -55,7 +55,10 @@
 |20. Cliente informa se é necessário ou não, e, em caso afirmativo, quanto. |21. Sistema salva a forma de pagamento escolhida.|
 
 # Diagrama de Sequência
-![seq](https://user-images.githubusercontent.com/83614505/200988035-248fd2aa-8148-4a11-8681-001ca46e10ce.png)
+![dia seq](https://user-images.githubusercontent.com/83614505/202071748-4f882962-389a-479f-ba3a-4d402147bbc1.png)
+
+# Diagrama de Classe de Projeto
+![dia proj](https://user-images.githubusercontent.com/83614505/202071826-f5c42059-64d4-4b98-aee2-93b742cd4b09.png)
 
 # Interface - Menu principal
 ![image](https://user-images.githubusercontent.com/83614505/200988265-81a8621c-d2b7-47bf-899d-65fb5450902e.png)
