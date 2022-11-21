@@ -20,7 +20,7 @@
 |6. O Entregador inicia o trajeto entre a franquia e o local de entrega.| 7. O Sistema informa para o Cliente e ao Entregador, o tempo aproximado do trajeto e a distancia do Entregador até o local de entrega.|
 |8. O Entregador dirige da franquia até o local de entrega pela rota calculada.|9. O Sistema atualiza as informações de tempo de chegada e distancia entre o entregador e o local de entrega, conforme o entregador se dirige até o local de entrega, e mostra as informações para o Cliente e para o Entregador|
 |10. O Entregador avisa ao Sistema, que ele chegou ao destino, e o Entregador aguarda no local.|11. O Sistema avisa ao Cliente que o entregador chegou ao destino, e envia um código de confirmação para o Cliente e para o Entregador.|
-|12.Após o Cliente Chegar no local, o Entregador confirma a identidade do Cliente através do código de confirmação enviado para ambos, e o Entregador Finaliza a entrega|13. O Sistema Finaliza o pedido.|
+|12.Após o Cliente Chegar no local, o Entregador confirma a identidade do Cliente através do código de confirmação enviado para ambos, e o Entregador Finaliza a entrega|13. O Sistema Finaliza o pedido, e libera o Entregador desta Entrega.|
 
 
 # Fluxo Alternativo - 8 Ocorre atraso no tempo da Entrega.
