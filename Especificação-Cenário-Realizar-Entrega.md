@@ -56,7 +56,7 @@
 ![image](https://user-images.githubusercontent.com/83624858/193376064-21c26574-eb2b-4792-baaf-6c94bf579057.png)
 
 # Interface -Passo 11: Entregador Chegou no Destino
-![image](https://user-images.githubusercontent.com/83624858/203167653-4cc15f1b-c81a-4e26-b1f8-e591a3fd8530.png)
+![image](https://user-images.githubusercontent.com/83624858/203167738-54af8c04-b052-4f1e-9427-e5c127bdbfe7.png)
 
 # Interface -Passo 13: Pedido Finalizado
 ![image](https://user-images.githubusercontent.com/83624858/200967043-f0f70ad5-50c5-4840-9a32-b44378a80065.png)
