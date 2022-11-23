@@ -45,10 +45,6 @@
 # Diagrama de Sequência  
 ![image](https://user-images.githubusercontent.com/83624858/203448960-15e27827-a75e-41a1-ac1e-ddd20728b76b.png)
 
-
-
-![image](https://user-images.githubusercontent.com/83624858/201806299-9d113129-2f7e-4871-bdb1-8f51c6133a7f.png)![image](https://user-images.githubusercontent.com/83624858/201806387-08f14840-f774-4a2f-8eb8-385e3d4c3d89.png)
-
 # Diagrama de Classe de Projeto
 ![image](https://user-images.githubusercontent.com/83624858/202066596-f38bbfe8-afdc-47c6-b2be-c2e49e43ddfe.png)
 
