@@ -46,6 +46,7 @@
 ![image](https://user-images.githubusercontent.com/83624858/203630262-61bdd73c-9107-4e58-b76f-7c687dc03b00.png)
 
 # Diagrama de Classe de Projeto
+![image](https://user-images.githubusercontent.com/83624858/203636066-5ae68033-ef10-4764-aba6-e70f3e45a8b3.png)
 
 
 # Interface -Passo 2: Sistema Informa que o Pedido foi finalizado
