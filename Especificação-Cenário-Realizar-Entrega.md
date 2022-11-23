@@ -43,7 +43,7 @@
 ||8.1 Em casos mais graves, o Sistema vai reembolsar o Cliente caso ele tenha pagado.|
 
 # Diagrama de Sequência  
-![image](https://user-images.githubusercontent.com/83624858/203629589-2687608d-6749-4164-a5c8-fe7b42279f08.png)
+![image](https://user-images.githubusercontent.com/83624858/203630262-61bdd73c-9107-4e58-b76f-7c687dc03b00.png)
 
 # Diagrama de Classe de Projeto
 
