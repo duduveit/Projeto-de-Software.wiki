@@ -43,12 +43,10 @@
 ||8.1 Em casos mais graves, o Sistema vai reembolsar o Cliente caso ele tenha pagado.|
 
 # Diagrama de Sequência  
-![image](https://user-images.githubusercontent.com/83624858/203448960-15e27827-a75e-41a1-ac1e-ddd20728b76b.png)
+![image](https://user-images.githubusercontent.com/83624858/203629589-2687608d-6749-4164-a5c8-fe7b42279f08.png)
 
 # Diagrama de Classe de Projeto
-![image](https://user-images.githubusercontent.com/83624858/202066596-f38bbfe8-afdc-47c6-b2be-c2e49e43ddfe.png)
-
-
+![image](https://user-images.githubusercontent.com/83624858/203629589-2687608d-6749-4164-a5c8-fe7b42279f08.png)
 # Interface -Passo 2: Sistema Informa que o Pedido foi finalizado
 ![image](https://user-images.githubusercontent.com/83624858/200965390-7665d2bd-8c0b-487c-95a2-3214fe19347f.png)
 
